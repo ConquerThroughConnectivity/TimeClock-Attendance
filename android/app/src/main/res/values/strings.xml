@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">attendance</string>
+    <string name="facebook_app_id">1148189236783897</string>
+    <string name="fb_login_protocol_scheme">fb1148189236783897</string>
+    <string name="facebook_client_token">cf764469a2df6d2fa302687662e61636</string>
+</resources>
